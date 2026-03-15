@@ -1,0 +1,7 @@
+artifact_location: file:C:/Users/iswar/Downloads/IRIS_CLASSIFICATION-main/IRIS_CLASSIFICATION-main/mlruns/838003214467294185
+creation_time: 1773595020169
+experiment_id: '838003214467294185'
+last_update_time: 1773595020169
+lifecycle_stage: active
+name: iris-classification
+workspace: default

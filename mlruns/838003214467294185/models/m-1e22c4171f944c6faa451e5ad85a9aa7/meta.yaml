@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/iswar/Downloads/IRIS_CLASSIFICATION-main/IRIS_CLASSIFICATION-main/mlruns/838003214467294185/models/m-1e22c4171f944c6faa451e5ad85a9aa7/artifacts
+creation_timestamp: 1773595020453
+experiment_id: '838003214467294185'
+last_updated_timestamp: 1773595024333
+model_id: m-1e22c4171f944c6faa451e5ad85a9aa7
+model_type: null
+name: model
+source_run_id: 6e427507f9b043f68c5ff46e46506689
+status: 2
+status_message: null

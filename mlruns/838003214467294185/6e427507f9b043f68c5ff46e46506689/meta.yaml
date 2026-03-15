@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/iswar/Downloads/IRIS_CLASSIFICATION-main/IRIS_CLASSIFICATION-main/mlruns/838003214467294185/6e427507f9b043f68c5ff46e46506689/artifacts
+end_time: 1773595024371
+entry_point_name: ''
+experiment_id: '838003214467294185'
+lifecycle_stage: active
+run_id: 6e427507f9b043f68c5ff46e46506689
+run_name: rebellious-auk-966
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773595020293
+status: 3
+tags: []
+user_id: iswar
